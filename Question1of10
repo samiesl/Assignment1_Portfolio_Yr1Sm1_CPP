@@ -1,0 +1,9 @@
+//Fill in the blanks in the code below so the program outputs "Coding is Cool" to the console.//
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    cout <<"Coding is Cool" << endl;
+}
