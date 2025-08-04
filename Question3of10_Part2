@@ -1,0 +1,39 @@
+
+/* Advanced requirements
+Have the user input the values for name, hometown and age
+Try giving the program both your first and second name when asked. 
+What do you notice? Can you provide a fix?
+Try entering a string or letter value when asked to enter your age. 
+What happens? Can you provide a fix?//
+
+Answer to the question no 3 part2 (Advanced requirments) */
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string FullName, FirstName, LastName, HomeTown; // Declaring variables splitting the name into first and last name
+    int Age; 
+    cout << "Enter Your First Name : " ; // Prompting to get the input 
+    cin >> FirstName;                    // getting user input
+    
+    cout << "Enter Your Last Name : " ; // Prompting to get the input 
+    cin >> LastName;                    // getting user input
+
+    FullName = FirstName + " " + LastName; 
+
+    cout << "Enter Your HomeTown: "; // Prompting to get the input
+    cin >> HomeTown;                 // getting user input 
+    cout << "Enter Your Age: "; 
+    while (!(cin>>Age)) {
+        cout << "Invalid Age! Please enter a valid age again: " ;
+        cin. clear();     
+        cin. ignore (1000, '\n'); // to stop getting same output message again and again
+    }
+
+    cout << "Here is your personal detail: " << "\n" << "Name: " << FullName << "\n" 
+    << "Home town: " << HomeTown << "\n" << "Age: " << Age << endl;
+
+    return 0; 
+}
